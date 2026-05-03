@@ -13,7 +13,7 @@ ContractGuard 基于 LangGraph 构建了一个由 4 个 AI Agent 协作的合同
 - **评级 Agent**：综合打分，如高风险证据不足则**回退到检索节点**重新搜索，直到达标或达到上限
 
 工作流图：
-![工作流](screenshots/workflow.png) （可自行补充截图）
+
 
 ## 快速开始
 1. 克隆仓库
@@ -29,4 +29,3 @@ ContractGuard 基于 LangGraph 构建了一个由 4 个 AI Agent 协作的合同
 - Streamlit 可视化
 
 ## 示例截图
-（请在此处放置 Streamlit 运行截图和录屏）
